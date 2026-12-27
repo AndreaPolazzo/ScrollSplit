@@ -24,10 +24,10 @@ Requires macOS 13 or later, Apple Silicon or Intel.
 
 ## Good to know
 
-- **Magic Mouse isn't reversed**: macOS reports its scrolling like a trackpad's.
-- **Privacy**: ScrollSplit listens to scroll events only, never keyboard or clicks, and makes no network connections.
-- **Battery**: it does no background work once the Accessibility permission is granted; it wakes up only when you scroll.
-- **Updates**: every release is signed with the same certificate, so macOS can keep the Accessibility permission.
+- **Magic Mouse**: not supported. ScrollSplit works with mice that have a real wheel.
+- **Privacy**: it only sees scrolling. It doesn't read what you type and never goes online.
+- **Battery**: when you're not scrolling, it does nothing.
+- **Updates**: you shouldn't have to grant the permission again.
 
 ## Build from source
 
