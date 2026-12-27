@@ -47,11 +47,6 @@ jobs:
           echo "SIGN_IDENTITY=$HASH" >> "$GITHUB_ENV"
           if [[ "$LINE" == *"Developer ID Application"* ]]; then
             echo "DEVELOPER_ID=1" >> "$GITHUB_ENV"
-          else
-            # Self-signed: codesign lo usa solo se la macchina lo considera attendibile
-            security find-certificate -p "$KC" > "$RUNNER_TEMP/sign.pem"
-            sudo security authorizationdb write com.apple.trust-settings.admin allow
-            sudo security add-trusted-cert -d -r trustRoot -p codeSign -k /Library/Keychains/System.keychain "$RUNNER_TEMP/sign.pem"
           fi
 
       - name: Installa create-dmg
